@@ -1,0 +1,38 @@
+# ===============================
+# Git Ignore for Emotion Detector
+# ===============================
+
+# Python cache and build files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Jupyter / Colab checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE / Editor files
+.vscode/
+.idea/
+
+# Model and dataset files (too large for GitHub)
+*.keras
+*.zip
+*.csv
+*.npz
+*.npy
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Temporary or test files
+*.tmp
+*.bak
+*.swp
