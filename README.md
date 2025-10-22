@@ -8,7 +8,7 @@ This project detects human emotions (Angry, Disgust, Fear, Happy, Sad, Surprise,
 ## 🖼️ Demo
 
 ![Emotion Detection Demo](assets/demo_screenshot.png)
-> *(You can replace this with a short GIF, e.g. `assets/demo.gif`, showing your webcam app in action.)*
+> Might replace this section with Screenshot from webcam and make it into Screenshot such as .png , .jpg or .gif
 
 ---
 

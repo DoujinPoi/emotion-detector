@@ -1,18 +1,20 @@
-# ===============================
-# 🎥 Emotion Detection (Pro Version)
-# ===============================
 import cv2
 import numpy as np
 import time
 from tensorflow.keras.models import load_model
+import os
 
-# Load the trained model
-model = load_model('best_emotion_model_resumed.h5')
+# Load the model
+#model = load_model('../model/best_emotion_model_resumed.h5')
+model_path = os.path.join(os.path.dirname(__file__), '../model/best_emotion_model_resumed.h5')
+print(f"📂 Loading model from: {os.path.abspath(model_path)}")
+model = load_model(model_path)
+print("✅ Model loaded successfully.")
 
 # FER2013 emotion labels
 emotion_labels = ['Angry', 'Disgust', 'Fear', 'Happy', 'Sad', 'Surprise', 'Neutral']
 
-# Emotion-based colors (BGR)
+# Emotion based colors
 emotion_colors = {
     'Angry': (0, 0, 255),        # Red
     'Disgust': (0, 100, 0),      # Dark green
@@ -23,7 +25,7 @@ emotion_colors = {
     'Neutral': (0, 255, 0)       # Green
 }
 
-# Load face detector
+# Load the face detector
 face_cascade = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_frontalface_default.xml')
 
 cap = cv2.VideoCapture(0)
