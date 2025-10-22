@@ -13,6 +13,7 @@ This project detects human emotions (Angry, Disgust, Fear, Happy, Sad, Surprise,
 ---
 
 ## 📂 Project Structure
+
 emotion-detector/
 │
 ├── model/
@@ -112,7 +113,7 @@ You can either **run the webcam emotion detection locally** or **train your own 
 The pretrained model `best_emotion_model_resumed.h5` is already included in the repository under `/model/`.  
 To launch the real-time demo, simply run:
 
-```bash
+
 python src/detect_webcam_pro.py
 
 Your webcam will open, and the app will display a live video feed with detected faces and emotions such as:
