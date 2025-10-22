@@ -8,7 +8,7 @@ This project detects human emotions (Angry, Disgust, Fear, Happy, Sad, Surprise,
 ## 🖼️ Demo
 
 ![Emotion Detection Demo](assets/demo_screenshot.png)
-> Might replace this section with Screenshot from webcam and make it into Screenshot such as .png , .jpg or .gif
+> Might replace this section with Screenshot from webcam and make it into Screenshot such as .png , .jpg
 
 ---
 
@@ -21,7 +21,7 @@ emotion-detector/
 │
 ├── src/
 │ ├── train_model.ipynb # Model training notebook (Google Colab)
-│ └── detect_webcam_pro.py # Real-time emotion detection script
+│ └── detect_webcam.py # Real-time emotion detection script
 │
 ├── requirements.txt # Dependencies
 └── README.md # Project documentation
@@ -38,7 +38,7 @@ cd emotion-detector
 
 pip install -r requirements.txt
 
-python src/detect_webcam_pro.py
+python src/detect_webcam.py
 
 🧠 Model Training
 
@@ -114,7 +114,7 @@ The pretrained model `best_emotion_model_resumed.h5` is already included in the 
 To launch the real-time demo, simply run:
 
 
-python src/detect_webcam_pro.py
+python src/detect_we.py
 
 Your webcam will open, and the app will display a live video feed with detected faces and emotions such as:
 Happy (82.5%)
